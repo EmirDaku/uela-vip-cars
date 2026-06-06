@@ -3,11 +3,9 @@
 
 Auto UELA is a modern, responsive car sales website built using **HTML, CSS, and JavaScript**, showcasing luxury cars and upcoming motorcycles. The project is designed as a practice and portfolio piece for web development skills.
 
----
 
-## 🌐 Live Preview
-*(If hosted, add link here)*  
-Example: https://your-project-link.com
+
+
 
 ---
 
